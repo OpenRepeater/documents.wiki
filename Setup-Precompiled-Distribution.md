@@ -6,3 +6,7 @@ In order to setup your preconfigured bootable SD card you will need the followin
 * An Imaging Application such as ApplePi-Baker (Mac) or ____________ (Windows)
 
 # Installing From a Mac
+
+
+Links
+* [ApplePi-Baker](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/)
