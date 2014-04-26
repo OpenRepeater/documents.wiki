@@ -1,5 +1,5 @@
 ## Introduction
-One of my goals for the new year is dusting off and old hobby and getting back into amateur radio. I got licensed back in the early ’90s, but going to college and having a family took precedence. I’ve been watching a number of videos on YouTube over the last year or so related to both Ham radio and the Raspberry Pi…a small Linux based computer.
+One of my goals for the new year is dusting off an old hobby and getting back into amateur radio. I got licensed back in the early ’90s, but going to college and having a family took precedence. I’ve been watching a number of videos on YouTube over the last year or so related to both Ham radio and the Raspberry Pi…a small Linux based computer.
 
 It wasn’t until recently that I discovered that it had IO pins on it to allow it to function in a similar way to an Arduino and allow it to control external hardware. It also has more processing horsepower and audio output capabilities. My brain started turning about the possibilities and I thought that it would make a great little repeater controller for setting up a temporary or emergency repeater.
 
