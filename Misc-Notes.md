@@ -42,22 +42,22 @@
     * sudo nano /etc/network/interfaces
         * auto wlan0, iface wlan0 inet static
         * address 10.0.0.1, netmask 255.255.255.0
-sudo nano /etc/dnsmasq.conf
-interface=wlan0
-dhcp-range=10.0.0.2,10.0.0.100,12h
-sudo nano /etc/hostapd/hostapd.conf (NEW FILE)
-interface=wlan0
-driver=nl80211
-ssid=repeater
-hw_mode=g
-channel=8
-wpa=2
-wpa_passphrase=raspberry
-wpa_key_mgmt=WPA-PSK
-wpa_pairwise=CCMP
-rsn_pairwise=CCMP
-sudo nano /etc/default/hostapd.conf
-DAEMON_CONF="/etc/hostapd/hostapd.conf"
+    * sudo nano /etc/dnsmasq.conf
+        * interface=wlan0
+        * dhcp-range=10.0.0.2,10.0.0.100,12h
+    * sudo nano /etc/hostapd/hostapd.conf (NEW FILE)
+        * interface=wlan0
+        * driver=nl80211
+        * ssid=repeater
+        * hw_mode=g
+        * channel=8
+        * wpa=2
+        * wpa_passphrase=raspberry
+        * wpa_key_mgmt=WPA-PSK
+        * wpa_pairwise=CCMP
+        * rsn_pairwise=CCMP
+    * sudo nano /etc/default/hostapd.conf
+        * DAEMON_CONF="/etc/hostapd/hostapd.conf"
 1. Setup Samba (File Sharing)
 sudo apt-get install samba
 sudo nano /etc/samba/smb.conf
