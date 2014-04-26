@@ -33,15 +33,15 @@
 1. sudo apt-get update
 1. sudo apt-get upgrade
 1. Set Static IP address on eth0
-    1. sudo nano /etc/network/interfaces
-Change “iface eth0 inet dhcp” to “iface eth0 inet static”
-address 192.168.1.73, netmask 255.255.255.0, gateway 192.168.1.1
-sudo reboot
-Setup WiFi Adapter and Wireless Access Point
-sudo apt-get install hostapd dnsmasq
-sudo nano /etc/network/interfaces
-auto wlan0, iface wlan0 inet static
-address 10.0.0.1, netmask 255.255.255.0
+    * sudo nano /etc/network/interfaces
+    * Change “iface eth0 inet dhcp” to “iface eth0 inet static”
+    * address 192.168.1.73, netmask 255.255.255.0, gateway 192.168.1.1
+    * sudo reboot
+1. Setup WiFi Adapter and Wireless Access Point
+    * sudo apt-get install hostapd dnsmasq
+    * sudo nano /etc/network/interfaces
+        * auto wlan0, iface wlan0 inet static
+        * address 10.0.0.1, netmask 255.255.255.0
 sudo nano /etc/dnsmasq.conf
 interface=wlan0
 dhcp-range=10.0.0.2,10.0.0.100,12h
@@ -58,7 +58,7 @@ wpa_pairwise=CCMP
 rsn_pairwise=CCMP
 sudo nano /etc/default/hostapd.conf
 DAEMON_CONF="/etc/hostapd/hostapd.conf"
-Setup Samba (File Sharing)
+1. Setup Samba (File Sharing)
 sudo apt-get install samba
 sudo nano /etc/samba/smb.conf
 Global Settings (Modify/Add)
@@ -75,7 +75,7 @@ Share Definitions (Add)
 ( 2nd Share for Scripts)
 sudo chmod -R 777 /var/www
 sudo /etc/init.d/samba restart
-Install Web Server (Apache, PHP, MySQL, phpMyAdmin)
+1. Install Web Server (Apache, PHP, MySQL, phpMyAdmin)
 sudo apt-get install apache2 php5 libapache2-mod-php5
 (sudo groupadd www-data)
 (sudo usermod -g www-data www-data)
@@ -89,23 +89,23 @@ Download latest version from http://www.phpmyadmin.net
 Unzip locally and rename to phpMyAdmin
 Move to web root via network share created above
 Access via web browser and login with root account previously setup
-Install MemCached
+1. Install MemCached
 sudo apt-get install memcached
 sudo apt-get install php-pear
 sudo apt-get install php5-dev
 sudo pecl install memcache
 sudo apt-get install python-memcache
 Add “extension=memcached.so” to php.ini (located at /etc/php5/apache2/php.ini and restart apache)
-Install Various Dependancies (espeak, etc)
+1. Install Various Dependancies (espeak, etc)
 sudo apt-get install python-mysqldb
 sudo apt-get install espeak
 sudo apt-get install mpg321
-Copy Program Files
-MySQL
-Setup username in phpMyAdmin (username: pi, password: raspberry, host: localhost, privileges: ALL)
-Import SQL for database (repeater)
-Copy HTML/PHP Files
-Copy Python Program Files
+1. Copy Program Files
+    * MySQL
+        * Setup username in phpMyAdmin (username: pi, password: raspberry, host: localhost, privileges: ALL)
+        * Import SQL for database (repeater)
+        * Copy HTML/PHP Files
+        * Copy Python Program Files
 
 Setup Wifi Adapter as Access Point 
 http://raspberrypi.stackexchange.com/questions/9998/turning-raspberry-pi-into-a-access-point
@@ -115,30 +115,23 @@ http://www.daveconroy.com/using-your-raspberry-pi-as-a-wireless-router-and-web-s
 Install Apache
 
 
-Other Notes
-
-OS
-http://www.raspbian.org/
-
-SPEECH SYNTHESIS
-http://www.youtube.com/watch?v=br-xyW8iccg
-
-GPIO PINS(INPUT/OUTPUT)
-http://www.youtube.com/watch?v=GyKRixXuu2k
-http://www.youtube.com/watch?v=0i2C3Qagosc
-
-MORSE CODE
-http://www.youtube.com/watch?v=z1KApYld-Yg
-raspberry pi text to morse code
-
-DTMF DECODER
-http://www.youtube.com/watch?v=_-q8Jjr1jnc
-http://www.youtube.com/watch?v=o6CZQKt1KRM
-
-COURTESY TONES
-See Zip File (Compiled by Scott Zimmerman N3XCC)
-
-GPS Receiver (gpsd)
-http://www.youtube.com/watch?v=fd2aIRX-DdI
-http://www.catb.org/gpsd/gpspipe.html
-gpspip -w -n10
+## Other Notes
+* OS
+    * http://www.raspbian.org/
+* SPEECH SYNTHESIS
+    * http://www.youtube.com/watch?v=br-xyW8iccg
+* GPIO PINS(INPUT/OUTPUT)
+    * http://www.youtube.com/watch?v=GyKRixXuu2k
+    * http://www.youtube.com/watch?v=0i2C3Qagosc
+* MORSE CODE
+    * http://www.youtube.com/watch?v=z1KApYld-Yg
+    * raspberry pi text to morse code
+* DTMF DECODER
+    * http://www.youtube.com/watch?v=_-q8Jjr1jnc
+    * http://www.youtube.com/watch?v=o6CZQKt1KRM
+* COURTESY TONES
+    * See Zip File (Compiled by Scott Zimmerman N3XCC)
+* GPS Receiver (gpsd)
+    * http://www.youtube.com/watch?v=fd2aIRX-DdI
+    * http://www.catb.org/gpsd/gpspipe.html
+    * gpspip -w -n10
