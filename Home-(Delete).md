@@ -1,3 +1,0 @@
-Welcome to the rpi-repeater-controller wiki! Please Check Back Soon...
-
-### For available documents, see the Pages tab above.
