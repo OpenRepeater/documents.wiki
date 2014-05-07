@@ -1,3 +1,4 @@
+# Welcome
 So...you want to roll up your sleeves and get involved in the project? GREAT! Here is some information and steps you will need to know to get started. Let's make new strides in ham radio together!
 
 ### Prerequisites 
@@ -6,10 +7,19 @@ So...you want to roll up your sleeves and get involved in the project? GREAT! He
 * You will need a 8GB or larger SD card to put the system onto (I am working to see if I can compact that in the future).
 * You will also need some electronics know how to make the interface circuitry. 
 
-# Let Us Know How You'd Like to be Involved
+# Register Yourself
+If you haven't done so already, I have a contributor information form (coming soon) on my website, please fill this out. This will provide me with your basic information so I can contact you. It will also add you to the project mailing list so I can send out current information to keep everyone involved up to date. If you plan to help contribute to the hardware or software design, then it will also ask for your GitHub user ID so I can add you as a contributor to the project. 
 ...
 
 # Setting up the Software
 [Getting Started Guide](https://github.com/alleghenycreative/rpi-repeater-controller/wiki/Getting-Started-(Software-Setup))
 
-# GPIO Pinouts
+# Hardware
+### Eagle CAD
+The interface board schematics and PCB designs will be done in Eagle CAD. You will be able to download these files from the appropriate branch to work with locally on your machine. If you are working on the design to contribute back, then you will be able commit these back to the repository provided you have been given contributor privileges. Eagle is free for basic use, the main limiting factor is the size of the PCB that can be designed with it is limited, but should be acceptable for the use of this project.
+
+[Download Eagle CAD](http://www.cadsoftusa.com/download-eagle/) _(Windows, Mac, and Linux)_
+
+**Why are you requiring that Eagle CAD be used?** I would like to keep the hardware designs in Eagle CAD for a number of reason. 1) So it makes it easier for a larger number of people to work on the interface schematics and PCB designs, 2) A free version is available, 3) It is a widely accepted format with many board houses. Designing this way will permit individuals to have their own low run boards made or eventually they could be offered as PCB kits or fully assembled interface boards for purchase.
+### Hardware Drawing Locations
+### GPIO Pinouts
