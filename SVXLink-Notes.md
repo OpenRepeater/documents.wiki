@@ -12,3 +12,11 @@ Install SVX Link
 * sudo make
 * sudo make install
 * (Delete svxlink-13.12.tar.gz for Downloads?)
+
+* cd ~/downloads/
+* wget http://sourceforge.net/projects/svxlink/files/sounds/13.12/svxlink-sounds-en_US-heather-16k-13.12.tar.bz2
+* cd /usr/share/svxlink/sounds
+* sudo tar -xvjpf ~/downloads/svxlink-sounds-en_US-heather-16k-13.12.tar.bz2
+* sudo ln -s en_US-heather-16k en_US
+* rm ~/downloads/svxlink-sounds-en_US-heather-16k-13.12.tar.bz2
+
