@@ -10,6 +10,7 @@ wget http://sourceforge.net/projects/svxlink/files/svxlink/13.12/svxlink-13.12.t
 tar xvzf svxlink-13.12.tar.gz
 cd svxlink-13.12
 
-make
-make install
+sudo make
+sudo make install
 (Delete svxlink-13.12.tar.gz for Downloads?)
+
