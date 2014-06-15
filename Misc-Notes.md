@@ -64,7 +64,7 @@
     * Global Settings (Modify/Add)
         * workgroup = WORKGROUP
         * netbios name = raspberrypi
-        * Authentication (Modify)
+    * Authentication (Modify)
         * security = share
     * Share Definitions (Add)
         * [html_root]
