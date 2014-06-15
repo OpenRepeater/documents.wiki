@@ -59,22 +59,22 @@
     * sudo nano /etc/default/hostapd.conf
         * DAEMON_CONF="/etc/hostapd/hostapd.conf"
 1. Setup Samba (File Sharing)
-sudo apt-get install samba
-sudo nano /etc/samba/smb.conf
-Global Settings (Modify/Add)
-workgroup = WORKGROUP
-netbios name = raspberrypi
-Authentication (Modify)
-security = share
-Share Definitions (Add)
-[html_root]
-   comment = htmlRoot
-   path = /var/www
-   read only = no
-   guest ok = yes
-( 2nd Share for Scripts)
-sudo chmod -R 777 /var/www
-sudo /etc/init.d/samba restart
+* sudo apt-get install samba
+* sudo nano /etc/samba/smb.conf
+* Global Settings (Modify/Add)
+** workgroup = WORKGROUP
+** netbios name = raspberrypi
+** Authentication (Modify)
+** security = share
+* Share Definitions (Add)
+** [html_root]
+**    comment = htmlRoot
+**    path = /var/www
+**    read only = no
+**    guest ok = yes
+* ( 2nd Share for Scripts)
+* sudo chmod -R 777 /var/www
+* sudo /etc/init.d/samba restart
 1. Install Web Server (Apache, PHP, MySQL, phpMyAdmin)
 sudo apt-get install apache2 php5 libapache2-mod-php5
 (sudo groupadd www-data)
