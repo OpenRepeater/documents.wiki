@@ -5,3 +5,8 @@ Below are some WIKI pages to help you get started with this project.
 
 ## How can I help?
 * [Contributor Guidelines](https://github.com/alleghenycreative/rpi-repeater-controller/wiki/Contributor-Guidelines)
+
+<!--
+your comment goes here
+and here
+-->
