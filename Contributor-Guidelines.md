@@ -4,7 +4,8 @@ So...you want to roll up your sleeves and get involved in the project? GREAT! He
 ### Prerequisites 
 * You will need a Raspberry Pi, Model B
 * You will need at least a 1A 5VDC power supply to run it and any additional hardware (interface board, wifi dongle, etc)
-* You will need a 8GB or larger SD card to put the system onto (I am working to see if I can compact that in the future).
+* You will need a 4GB or larger SD card to put the system onto.
+* You will need a USB sound card/dongle for audio IN/OUT. I am using this one: http://bit.ly/WtwnJV. others should work, but I haven't tested them.
 * You will also need some electronics know how to make the interface circuitry. 
 
 # Register Yourself
