@@ -5,17 +5,17 @@ So...you want to roll up your sleeves and get involved in the project? GREAT! He
 * You will need a Raspberry Pi, Model B
 * You will need at least a 1A 5VDC power supply to run it and any additional hardware (interface board, wifi dongle, etc)
 * You will need a 4GB or larger SD card to put the system onto.
-* You will need a USB sound card/dongle for audio IN/OUT. I am using this one: http://bit.ly/WtwnJV. others should work, but I haven't tested them.
+* You will need a USB sound card/dongle for audio IN/OUT. I am using this one: http://bit.ly/WtwnJV. Others should work, but I haven't tested them.
 * You will also need some electronics know how to make the interface circuitry. 
 
 # Register Yourself
-If you haven't done so already, I have a [contributor information form](http://openrepeater.com/contribute) on my website, please fill this out. This will provide me with your basic information so I can contact you. It will also add you to the project mailing list so I can send out current information to keep everyone involved up to date. If you plan to help contribute to the hardware or software design, then it will also ask for your GitHub user ID so that you can participate in discussions/issues and so that I can add you as a contributor to the project.
+If you haven't done so already, I have a [contributor information form](http://openrepeater.com/contribute) on my website, please fill this out. This will provide me with your basic information so I can contact you. It will also add you to the project mailing list so I can send out current information to keep everyone involved up to date. If you plan to help contribute to the hardware or software design, then it will also ask for your GitHub user ID so that you can participate in discussions/issues and so that I can add you as a contributor to the project if applicable.
 
 # Setting up the Software
-One of the next steps is to get the software setup and configured on your RPi. Fortunately, I've made a disk image of a preconfigured setup that has Raspbian, all the required code and dependancies. Simply follow the [Getting Started Guide](https://github.com/alleghenycreative/rpi-repeater-controller/wiki/Getting-Started-(Software-Setup)) to get your RPi up and running. Once you have it setup you will want to sync the web and script directories with GitHub. That is where the magic lives. For minor updates you should be able to do pulls of the directories, but for major updates flashing a new image to the SD may be required. In the future, I may write an update function that will work through the web control panel.
+One of the next steps is to get the software setup and configured on your RPi. Fortunately, I've made a disk image of a preconfigured setup that has Raspbian, all the required code and dependancies. Simply follow the [Getting Started Guide](https://github.com/alleghenycreative/rpi-repeater-controller/wiki/Getting-Started-(Software-Setup)) to get your RPi up and running.
 
-# GitHub Repository
-...
+# GitHub is a Work In Progress
+This repository is a work in progress. There really isn't much as far as files go that live here yet...besides some old Eagle CAD files. I am still trying to decide how I want to structure the GitHub repository. I may have to break it into multiple repositories. For now, the repository is being used for the WIKI development and Issue Tracking. If you have questions or problems associated with the project, be sure to open an issue. The is how all development communication should take place.
 
 # Hardware
 ### Eagle CAD
