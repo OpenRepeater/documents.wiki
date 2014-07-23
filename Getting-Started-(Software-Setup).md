@@ -1,6 +1,6 @@
 # System Requirements
 In order to setup your preconfigured bootable SD card you will need the following:
-* SD Card of 8GB or Greater
+* SD Card of 4GB or Greater
 * Card Reader capable of reading larger SDHC cards
 * The Disk Image
 * An Imaging Application such as ApplePi-Baker (Mac) or Win32DiskImager (Windows)
@@ -52,7 +52,7 @@ With this custom built distribution, the Raspberry Pi's Ethernet port is pre-con
 ....
 
 # Connect to the Web Control Panel
-....
+On a computer on the same network at the RPi, open a web browser and go to http://192.168.1.73/admin/. The default login is username: admin, password: raspberry. Once you are logged in, you can change the password in the upper right hand corner. 
 
-# Changing the Default Passwords
+# Note about Security
 ....
