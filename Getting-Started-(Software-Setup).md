@@ -45,14 +45,29 @@ The RPi is intended to run "headless" (meaning without a monitor and keyboard). 
 # Connecting to the Network
 With this custom built distribution, the Raspberry Pi's Ethernet port is pre-configured with a static IP address of 192.168.1.73. This network segment is the most common among routers. You will need to be able to connect to this IP address in order to access the web control panel and to be able to SSH into RPi. If your network is on the same 192.168.1.XXX segment and you don't have any thing on your network with the same IP address (192.168.1.73) then this process should pretty much be plug-and-play. If your network is setup differently then you will need to be able to setup a secondary network, or temporarily change the IP address of a computer to access the Pi and change it's network configuration to meet your needs. 
 
+<!--
 ### My Network is setup as 192.168.1.XXX
 ....
 
 ### My Network is setup differently (Not 192.168.1.XXX)
 ....
-
+-->
 # Connect to the Web Control Panel
 On a computer on the same network at the RPi, open a web browser and go to http://192.168.1.73/admin/. The default login is username: admin, password: raspberry. Once you are logged in, you can change the password in the upper right hand corner. 
 
+# Starting SVXLink
+SVXLink is not setup to start right out of the box for development purposes. You will need to SSH into the RPi at the default IP address (192.168.1.73) and log in with username: root, password: raspberry. There are two ways to start the server
+
+### Starting SVXLink from the Command Line (with CLI feedback)
+* Initialize the GPIO ports by running: "/var/www/svxlink gpio"
+* Then type: svxlink
+* To stop it, use CTRL + C
+
+### Starting SVXLink as a deamon
+* To start it type: "/var/www/svxlink start"
+* To stop it, type: "/var/www/svxlink stop"
+
+If you change any setting in the web interface, you will need to click on the link in the header of the page to rebuild the setting file, then you will need to stop SVXLink and restart it via SSH for the settings to take effect. Once everything is working as it should SVXLink will be setup in a future build to start as a deamon automatically and will be restarted by the web interface when a rebuild is initiated. 
+
 # Note about Security
-....
+For development purposes, the system is pretty loose security wise: root access, simple passwords, etc. This is the responsibility of each developer to lock down to their liking. This will be locked down later when coming out of the beta testing phase. 
