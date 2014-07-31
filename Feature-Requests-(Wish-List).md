@@ -5,3 +5,4 @@ The initial goal of this project is to provide a low cost, low power, compact re
 * fan / thermal protection of Transmitter
 * extra battery / auxiliary power
 * GPS receiver or Real Time Clock for accurate time keeping while not connected the the internet. 
+* Support for other Networks such as IRLP or AllStar.
