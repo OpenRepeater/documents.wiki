@@ -1,6 +1,6 @@
 New chages to openrepeater as of 06/29/2015
 
-generated svxlink debian jessie pkgs, openrepeater debian pkgs, and built openrepeater repo.
+Generated svxlink debian jessie pkgs, openrepeater debian pkgs, and built openrepeater repo.
 
 Built a arm build server for debian pkgs for debian jessie
 
