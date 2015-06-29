@@ -16,7 +16,6 @@ fail2ban and monit configuration
 
 gps location and clock setting
 
-custom tones upload page (upload/read into db/set proper permissions)
 
 
 
